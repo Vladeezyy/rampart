@@ -139,6 +139,9 @@ public final class SelfTest {
     }
     if (tick == spawnedAt + 20) {
       check("the animation ends after its duration", () -> pig.getAnimation() == IAnimatedEntity.NO_ANIMATION && pig.getAnimationTick() == 0);
+      // failed once in four runs on 26.4.1 (NeoForge), cause unknown: what the pig was doing
+      Rampart.LOG.info(PREFIX + "pig: server tick {}, spawned at {}, entity ticks {}, animation tick {}, alive {}, at {}",
+        tick, spawnedAt, pig.tickCount, pig.getAnimationTick(), pig.isAlive(), pig.position());
     }
     if (tick == spawnedAt + 25) {
       int passed = checks - failures.size();
