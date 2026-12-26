@@ -16,12 +16,13 @@ Players only need Rampart when a mod asks for it (for example our Rats port). Ta
 and loader from the [releases](https://github.com/Vladeezyy/rampart/releases) and put it into `mods`, on the server and
 on every client; Fabric also needs [Fabric API](https://modrinth.com/mod/fabric-api).
 
+- **26.4, 26.4.1**: NeoForge 26.4.0.34-beta+, Fabric Loader 0.20.1+, Java 25
 - **26.3**: NeoForge 26.3.0.94+, Fabric Loader 0.19.5+, Java 25
 - **26.2**: NeoForge 26.2.0.93+, Fabric Loader 0.19.5+, Java 25
 - **26.1.2**: NeoForge 26.1.2+, Fabric Loader 0.19.5+, Java 25
 - **1.21.1**: NeoForge 21.1.197+, Fabric Loader 0.16.14+, Java 21
 
-The source of each version is on its branch: `main` (1.21.1), `mc/26.1.2`, `mc/26.2`, `mc/26.3`.
+The source of each version is on its branch: `main` (1.21.1), `mc/26.1.2`, `mc/26.2`, `mc/26.3`, `mc/26.4`.
 
 ## Differences from Citadel
 
